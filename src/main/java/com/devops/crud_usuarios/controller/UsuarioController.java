@@ -41,4 +41,4 @@ public class UsuarioController {
     public boolean eliminar(@PathVariable Long id) {
         return usuarioService.eliminar(id);
     }
-}
+}//Fin clase Usuario Controller
